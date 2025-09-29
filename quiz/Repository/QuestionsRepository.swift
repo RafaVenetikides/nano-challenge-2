@@ -32,13 +32,19 @@ class QuestionsRepository {
             id: 3,
             question: "Você prefere destruir seus conhecimentos em programação ou em design?",
             firstOption: Option(text: "Programação", image: "swift"),
-            secondOption: Option(text: "design", image: "figma")
+            secondOption: Option(text: "Design", image: "figma")
         ),
         Question(
             id: 4,
             question: "Você prefere destruir a bridge ou o playday?",
             firstOption: Option(text: "Bridge", image: "bridge"),
             secondOption: Option(text: "Playday", image: "playday")
+        ),
+        Question(
+            id: 5,
+            question: "Você prefere destruir os Studio Display ou as mesas reguláveis?",
+            firstOption: Option(text: "Studio Display", image: "monitor"),
+            secondOption: Option(text: "Mesas reguláveis", image: "table")
         )
        ]
     }()
